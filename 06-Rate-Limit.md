@@ -1,4 +1,4 @@
-# Validations
+# Rate Limit
 
 #### Add express-rate-limit
 
