@@ -28,7 +28,7 @@ mkdir ./src/routes
 code ./src/routes/articles.ts
 ```
 
-```javascript
+```ts
 import { Router } from 'express';
 import { articlesController } from '../controllers/articles';
 
@@ -52,7 +52,7 @@ mkdir ./src/controllers
 code ./src/controllers/records.ts
 ```
 
-```javascript
+```ts
 import { Request, Response } from 'express';
 
 export const recordsController = () => {
@@ -87,7 +87,7 @@ export const recordsController = () => {
 code ./src/controllers/articles.ts
 ```
 
-```javascript
+```ts
 import { recordsController } from './records';
 
 export const articlesController = () => {
@@ -97,11 +97,11 @@ export const articlesController = () => {
 
 #### Initialize Express
 
-```
+```bash
 code ./src/app.ts
 ```
 
-```javascript
+```ts
 import express from 'express';
 import cors from 'cors';
 import { articlesRoutes } from './routes/articles';
@@ -128,7 +128,7 @@ export const app = async (port: number) => {
 code ./src/index.ts
 ```
 
-```javascript
+```ts
 import { config as configDotenv } from 'dotenv';
 import { app } from './app';
 

@@ -13,7 +13,7 @@ yarn add @types/swagger-ui-express @types/js-yaml --dev
 code ./src/routes/docs.ts
 ```
 
-```javascript
+```ts
 import { Router } from 'express';
 import swaggerUi, { JsonObject } from 'swagger-ui-express';
 import yaml from 'js-yaml';
@@ -51,7 +51,7 @@ export const docsRoutes = (router: Router) => {
 code ./src/app.ts
 ```
 
-```javascript
+```ts
 ...
 import { docsRoutes } from './routes/docs';
 
@@ -212,7 +212,7 @@ definitions:
 yarn dev
 ```
 
-```
+```bash
 open http://localhost:4000
 ```
 

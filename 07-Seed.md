@@ -7,7 +7,7 @@ mkdir ./src/utils
 code ./src/utils/seed.ts
 ```
 
-```javascript
+```ts
 import { createConnection, getRepository } from 'typeorm';
 import { Author } from '../entity/Author';
 import seed from './seed.json';
@@ -27,7 +27,7 @@ createConnection()
 code ./src/utils/seed.json
 ```
 
-```javascript
+```json
 {
   "authors": [
     {
@@ -70,7 +70,7 @@ code ./src/utils/seed.json
 code ./package.json
 ```
 
-```javascript
+```json
 {
   ...
   "scripts": {

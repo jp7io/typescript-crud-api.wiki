@@ -36,7 +36,7 @@ mkdir ./src/entity
 code ./src/entity/Article.ts
 ```
 
-```typescript
+```ts
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
 
 @Entity()
@@ -58,7 +58,7 @@ export class Article {
 code ./src/controllers/records.ts
 ```
 
-```javascript
+```ts
 import { Repository } from 'typeorm';
 import { Request, Response } from 'express';
 
@@ -106,7 +106,7 @@ export const recordsController = <T>(repository: Repository<T>) => {
 code ./src/controllers/articles.ts
 ```
 
-```javascript
+```ts
 import { getRepository } from 'typeorm';
 import { Article } from '../entity/Article';
 import { recordsController } from './records';
@@ -124,7 +124,7 @@ export const articlesController = () => {
 code ./src/index.ts
 ```
 
-```javascript
+```ts
 import { createConnection } from 'typeorm';
 import { config as configDotenv } from 'dotenv';
 import { app } from './app';

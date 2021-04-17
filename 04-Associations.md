@@ -6,7 +6,7 @@
 code ./src/entity/Author.ts
 ```
 
-```javascript
+```ts
 import { Entity, Column, PrimaryGeneratedColumn, OneToMany } from 'typeorm';
 import { Article } from './Article';
 
@@ -31,7 +31,7 @@ export class Author {
 code ./src/entity/Article.ts
 ```
 
-```javascript
+```ts
 import { ..., ManyToOne } from 'typeorm';
 import { Author } from './Author';
 
@@ -51,7 +51,7 @@ export class Article {
 code ./src/routes/authors.ts
 ```
 
-```javascript
+```ts
 import { Router } from 'express';
 import { authorsController } from '../controllers/authors';
 
@@ -74,7 +74,7 @@ export const authorsRoutes = (router: Router) => {
 code ./src/controllers/authors.ts
 ```
 
-```javascript
+```ts
 import { getRepository } from 'typeorm';
 import { Author } from '../entity/Author';
 import { recordsController } from './records';
@@ -92,7 +92,7 @@ export const authorsController = () => {
 code ./src/controllers/records.ts
 ```
 
-```javascript
+```ts
   ...
   const findAll = async (...) => {
     ...
@@ -110,11 +110,11 @@ code ./src/controllers/records.ts
 
 #### Add authors routes to Express
 
-```
+```bash
 code ./src/app.ts
 ```
 
-```javascript
+```ts
 ...
 import { articlesRoutes } from './routes/articles';
 import { authorsRoutes } from './routes/authors';

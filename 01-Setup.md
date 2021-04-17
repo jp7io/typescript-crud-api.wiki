@@ -9,7 +9,7 @@ cd typescript-crud-api
 
 #### Git
 
-```
+```bash
 git init -b main
 ```
 
@@ -17,7 +17,7 @@ git init -b main
 code .gitignore
 ```
 
-```
+```bash
 node_modules/
 build/
 .env
@@ -63,7 +63,7 @@ mkdir ./src
 code ./src/index.ts
 ```
 
-```javascript
+```ts
 console.log('Application is up and running!');
 ```
 
@@ -77,7 +77,7 @@ yarn add nodemon concurrently
 code package.json
 ```
 
-```javascript
+```json
   ...
   "license": ...,
   "scripts": {

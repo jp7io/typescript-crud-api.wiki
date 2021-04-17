@@ -14,7 +14,7 @@ mkdir ./src/middlewares
 code ./src/middlewares/rateLimiter.ts
 ```
 
-```javascript
+```ts
 import rateLimit from 'express-rate-limit';
 
 export const rateLimiter = rateLimit({
@@ -33,7 +33,7 @@ export const rateLimiter = rateLimit({
 code ./src/app.ts
 ```
 
-```javascript
+```ts
 ...
 import { rateLimiter } from './middlewares/rateLimiter';
 

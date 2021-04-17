@@ -12,8 +12,8 @@ yarn add class-validator
 code ./src/entity/Article.ts
 ```
 
-```javascript
-  import { Length } from 'class-validator';
+```ts
+import { Length } from 'class-validator';
 
   ...
 
@@ -34,8 +34,8 @@ code ./src/entity/Article.ts
 code ./src/entity/Author.ts
 ```
 
-```javascript
-  import { Length } from 'class-validator';
+```ts
+import { Length } from 'class-validator';
 
   ...
 
@@ -52,7 +52,7 @@ code ./src/entity/Author.ts
 code ./src/controllers/records.ts
 ```
 
-```javascript
+```ts
 import { Repository } from 'typeorm';
 import { Request, Response } from 'express';
 import { validate } from 'class-validator';

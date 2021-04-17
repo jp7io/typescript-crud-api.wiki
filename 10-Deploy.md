@@ -2,19 +2,19 @@
 
 #### Create new app
 
-```
+```bash
 heroku create
 ```
 
 #### Add Postgres
 
-```
+```bash
 heroku addons:create heroku-postgresql:hobby-dev
 ```
 
 #### Config
 
-```
+```bash
 heroku config:set \
        APP_URL="https://`heroku domains | grep herokuapp.com`" \
        TYPEORM_DRIVER_EXTRA='{"ssl":{"rejectUnauthorized":false}}' \
