@@ -7,14 +7,12 @@ code ./src/entity/Author.ts
 ```
 
 ```ts
-import { Entity, Column, PrimaryGeneratedColumn, OneToMany } from 'typeorm';
+import { Entity, Column, OneToMany } from 'typeorm';
+import { Record } from './Record';
 import { Article } from './Article';
 
 @Entity()
-export class Author {
-  @PrimaryGeneratedColumn()
-  id: number;
-
+export class Author extends Record {
   @Column()
   name: string;
 
@@ -33,10 +31,11 @@ code ./src/entity/Article.ts
 
 ```ts
 import { ..., ManyToOne } from 'typeorm';
+...
 import { Author } from './Author';
 
 @Entity()
-export class Article {
+export class Article extends Record {
   ...
 
   @ManyToOne((type) => Author, (author) => author.articles, {

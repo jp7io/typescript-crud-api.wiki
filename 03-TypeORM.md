@@ -29,21 +29,35 @@ TYPEORM_ENTITIES=build/entity/*.js
 
 Obs.: copy variables without passwords to .env.example
 
-#### Create Article entity
+#### Create Record abstract entity
 
 ```bash
 mkdir ./src/entity
+code ./src/entity/Record.ts
+```
+
+```ts
+import { Entity, PrimaryGeneratedColumn } from 'typeorm';
+
+@Entity()
+export abstract class Record {
+  @PrimaryGeneratedColumn()
+  id: number;
+}
+```
+
+#### Create Article entity
+
+```bash
 code ./src/entity/Article.ts
 ```
 
 ```ts
-import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
+import { Entity, Column } from 'typeorm';
+import { Record } from './Record';
 
 @Entity()
-export class Article {
-  @PrimaryGeneratedColumn()
-  id: number;
-
+export class Article extends Record {
   @Column()
   title: string;
 
