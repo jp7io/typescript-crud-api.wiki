@@ -22,6 +22,10 @@ https://github.com/jp7internet/typescript-crud-api/wiki
 
 #### Screenshots
 
+| Swagger | Entities |
+| ------------- | ------------- |
+| ![Swagger](https://github.com/jp7internet/typescript-crud-api/wiki/images/swagger.png) | ![Swagger](https://github.com/jp7internet/typescript-crud-api/wiki/images/entities.png) |
+
 https://github.com/jp7internet/typescript-crud-api/wiki/Screenshots
 
 #### Includes
