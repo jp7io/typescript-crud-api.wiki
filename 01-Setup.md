@@ -32,7 +32,7 @@ yarn init --yes
 #### Add TypeScript
 
 ```bash
-yarn add typescript --dev
+yarn add typescript
 ```
 
 ```bash
