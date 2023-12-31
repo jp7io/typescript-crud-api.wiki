@@ -2,8 +2,8 @@
 
 #### A guide to build a TypeScript CRUD API (Backend) with TypeORM.
 
-* GitHub: https://github.com/jp7internet/typescript-crud-api
-* Screenshots: https://github.com/jp7internet/typescript-crud-api/wiki/Screenshots
+* GitHub: https://github.com/jp7io/typescript-crud-api
+* Screenshots: https://github.com/jp7io/typescript-crud-api/wiki/Screenshots
 * Screencast: TODO
 
 #### Live Demo
@@ -25,5 +25,5 @@
 
 #### TypeScript CRUD (Frontend)
 
-* GitHub: https://github.com/jp7internet/typescript-crud
-* Live: https://jp7internet.github.io/typescript-crud
+* GitHub: https://github.com/jp7io/typescript-crud
+* Live: https://jp7io.github.io/typescript-crud
